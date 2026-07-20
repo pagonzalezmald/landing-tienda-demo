@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREL — Landing Demo</title>
+    <meta name="description" content="Landing page template for a contemporary home-goods boutique, with a working product filter and cart. Portfolio demo built by Pablo Gonzalez.">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="site-top-sticky">
+        <div class="demo-ribbon">
+            <span class="demo-ribbon-badge"><i class="fa-solid fa-flask"></i> Portfolio Demo</span>
+            <span class="demo-ribbon-text">This is a fictional shop built to showcase design &amp; code — no real payments are processed here.</span>
+            <a href="https://github.com/pagonzalezmald" target="_blank" class="demo-ribbon-credit">By Pablo Gonzalez →</a>
+        </div>
+
+        <header class="header">
+            <div class="container header-inner">
+                <a href="#home" class="logo">AUREL</a>
+                <nav class="menu">
+                    <a href="#home">Home</a>
+                    <a href="#collections">Collections</a>
+                    <a href="#shop">Shop</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="cart-btn" id="cart-btn" aria-label="Open cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-badge" id="cart-badge" hidden>0</span>
+                    </button>
+                    <button class="btn-menu" id="btn-menu" aria-label="Open menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            <nav class="side-menu" id="side-menu">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+    </div>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-inner">
+                <div class="hero-badge"><span class="dot"></span> Contemporary Home Goods</div>
+                <h1>Considered objects for a quieter home</h1>
+                <p class="hero-sub">Small-batch ceramics, linens, and everyday pieces designed to last — sourced from independent makers, shipped without the noise.</p>
+                <div class="hero-btns">
+                    <a href="#shop" class="btn">Shop the Collection</a>
+                    <a href="#about" class="btn btn-outline">Our Approach</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><strong>100%</strong><span>small-batch makers</span></div>
+                    <div class="stat"><strong>6</strong><span>core collections</span></div>
+                    <div class="stat"><strong>free</strong><span>returns within 30 days</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="collections" id="collections">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Shop by Room</h2>
+                    <p>Three collections, each edited down to the pieces worth keeping.</p>
+                </div>
+                <div class="collections-grid">
+                    <button class="collection-card" data-filter="Living">
+                        <i class="fa-solid fa-couch"></i>
+                        <h3>Living</h3>
+                        <p>Vases, lighting, and quiet accents.</p>
+                    </button>
+                    <button class="collection-card" data-filter="Dining">
+                        <i class="fa-solid fa-utensils"></i>
+                        <h3>Dining</h3>
+                        <p>Serveware built for everyday use.</p>
+                    </button>
+                    <button class="collection-card" data-filter="Bath">
+                        <i class="fa-solid fa-bath"></i>
+                        <h3>Bath</h3>
+                        <p>Simple rituals, better materials.</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop" id="shop">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Shop</h2>
+                    <p>Add pieces to your cart — full checkout preview, no charge.</p>
+                </div>
+
+                <div class="shop-filters" id="shop-filters">
+                    <button class="filter-pill active" data-filter="All">All</button>
+                    <button class="filter-pill" data-filter="Living">Living</button>
+                    <button class="filter-pill" data-filter="Dining">Dining</button>
+                    <button class="filter-pill" data-filter="Bath">Bath</button>
+                </div>
+
+                <div class="products-grid" id="products-grid">
+                    <div class="product-card" data-category="Living">
+                        <div class="product-swatch swatch-stone"><i class="fa-solid fa-vihara"></i></div>
+                        <h3>Ansel Ceramic Vase</h3>
+                        <p class="product-desc">Hand-thrown stoneware, matte glaze.</p>
+                        <div class="product-row">
+                            <span class="product-price">$68</span>
+                            <button class="btn btn-sm add-to-cart" data-id="ansel-vase" data-name="Ansel Ceramic Vase" data-price="68">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="Living">
+                        <div class="product-swatch swatch-sand"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h3>Solae Table Lamp</h3>
+                        <p class="product-desc">Linen shade, oak base.</p>
+                        <div class="product-row">
+                            <span class="product-price">$124</span>
+                            <button class="btn btn-sm add-to-cart" data-id="solae-lamp" data-name="Solae Table Lamp" data-price="124">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="Dining">
+                        <div class="product-swatch swatch-clay"><i class="fa-solid fa-plate-wheat"></i></div>
+                        <h3>Ferro Serving Board</h3>
+                        <p class="product-desc">Solid walnut, food-safe oil finish.</p>
+                        <div class="product-row">
+                            <span class="product-price">$54</span>
+                            <button class="btn btn-sm add-to-cart" data-id="ferro-board" data-name="Ferro Serving Board" data-price="54">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="Dining">
+                        <div class="product-swatch swatch-ivory"><i class="fa-solid fa-scroll"></i></div>
+                        <h3>Linen Table Runner</h3>
+                        <p class="product-desc">Stonewashed, undyed linen.</p>
+                        <div class="product-row">
+                            <span class="product-price">$38</span>
+                            <button class="btn btn-sm add-to-cart" data-id="linen-runner" data-name="Linen Table Runner" data-price="38">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="Bath">
+                        <div class="product-swatch swatch-sage"><i class="fa-solid fa-spa"></i></div>
+                        <h3>Bruma Bath Set</h3>
+                        <p class="product-desc">Organic cotton towels, set of three.</p>
+                        <div class="product-row">
+                            <span class="product-price">$46</span>
+                            <button class="btn btn-sm add-to-cart" data-id="bruma-set" data-name="Bruma Bath Set" data-price="46">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="Bath">
+                        <div class="product-swatch swatch-terracotta"><i class="fa-solid fa-soap"></i></div>
+                        <h3>Terra Soap Dish</h3>
+                        <p class="product-desc">Hand-cast terracotta.</p>
+                        <div class="product-row">
+                            <span class="product-price">$22</span>
+                            <button class="btn btn-sm add-to-cart" data-id="terra-dish" data-name="Terra Soap Dish" data-price="22">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about-inner">
+                <div class="about-text">
+                    <div class="section-title left">
+                        <h2>Our Approach</h2>
+                    </div>
+                    <p>AUREL works directly with a small group of independent makers to bring considered, well-made objects into everyday homes. No seasonal drops, no overproduction — just pieces designed to be used for years, restocked slowly as materials allow.</p>
+                    <ul class="why-list">
+                        <li><i class="fa-solid fa-check"></i> Small-batch production, made to order where possible</li>
+                        <li><i class="fa-solid fa-check"></i> Natural, responsibly-sourced materials</li>
+                        <li><i class="fa-solid fa-check"></i> Free returns within 30 days</li>
+                        <li><i class="fa-solid fa-check"></i> Carbon-neutral shipping on every order</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonios" id="testimonials">
+            <div class="container">
+                <div class="section-title">
+                    <h2>From Our Customers</h2>
+                    <p class="disclaimer"><i class="fa-solid fa-circle-info"></i> Example reviews created for this demo — not real customers.</p>
+                </div>
+                <div class="testimonios-grid">
+                    <div class="card testimonio-card">
+                        <span class="demo-pill">DEMO</span>
+                        <p>"The vase is even better in person — you can tell it's actually handmade, not mass-produced."</p>
+                        <div class="testimonio-author">Claire B. — Verified Buyer</div>
+                    </div>
+                    <div class="card testimonio-card">
+                        <span class="demo-pill">DEMO</span>
+                        <p>"Packaging alone told me this was a different kind of shop. Everything arrived exactly as described."</p>
+                        <div class="testimonio-author">Marcus D. — Verified Buyer</div>
+                    </div>
+                    <div class="card testimonio-card">
+                        <span class="demo-pill">DEMO</span>
+                        <p>"Returned one item that didn't match my space — the process took two minutes, no questions asked."</p>
+                        <div class="testimonio-author">Priya N. — Verified Buyer</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter" id="newsletter">
+            <div class="container newsletter-inner">
+                <h2>Stay in the loop</h2>
+                <p>New pieces, restocks, and the occasional studio note. No spam.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="you@email.com" required aria-label="Email address">
+                    <button type="submit" class="btn btn-light">Subscribe</button>
+                </form>
+                <p class="newsletter-note" id="newsletter-note" hidden><i class="fa-solid fa-check"></i> Thanks — this is a demo, so nothing was actually sent.</p>
+            </div>
+        </section>
+
+        <section class="contacto" id="contact">
+            <div class="container contacto-inner">
+                <div class="section-title left">
+                    <h2>Contact</h2>
+                    <p>Questions about an order or a piece? Reach out directly.</p>
+                </div>
+                <a class="contact-email" href="mailto:hello@aurel-demo.example">hello@aurel-demo.example</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">AUREL</div>
+            <nav class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="footer-credit">
+                Landing page demo by
+                <a href="https://github.com/pagonzalezmald" target="_blank">Pablo Gonzalez</a>
+                · <a href="https://github.com/pagonzalezmald/landing-tienda-demo" target="_blank">View code on GitHub</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Cart drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+        <div class="cart-drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart</h3>
+            <button class="cart-close" id="cart-close" aria-label="Close cart">✕</button>
+        </div>
+        <div class="cart-drawer-body" id="cart-drawer-body">
+            <p class="cart-empty">Your cart is empty.</p>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-subtotal-row">
+                <span>Subtotal</span>
+                <strong id="cart-subtotal">$0</strong>
+            </div>
+            <button class="btn btn-block" id="checkout-btn" disabled>Checkout</button>
+            <p class="cart-drawer-note">Demo cart — items reset on refresh.</p>
+        </div>
+    </aside>
+
+    <!-- Checkout modal -->
+    <div class="checkout-overlay" id="checkout-overlay">
+        <div class="checkout-modal">
+            <button class="checkout-close" id="checkout-close" aria-label="Close">✕</button>
+            <i class="fa-solid fa-circle-info checkout-icon"></i>
+            <h3>This is a demo checkout</h3>
+            <p>No payment is processed here. On a real build, this step connects to a live payment processor — for example:</p>
+            <div class="payment-chips">
+                <span class="payment-chip"><i class="fa-brands fa-stripe-s"></i> Stripe</span>
+                <span class="payment-chip"><i class="fa-brands fa-paypal"></i> PayPal</span>
+                <span class="payment-chip">Mercado Pago</span>
+            </div>
+            <button class="btn" id="checkout-continue">Continue Browsing</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
